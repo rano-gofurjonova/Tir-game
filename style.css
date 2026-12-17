@@ -1,0 +1,29 @@
+body{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    cursor: url(img/sell.png), default;
+}
+
+.table{
+    width: 90%;
+    border-bottom: 5px solid black;
+    display: flex;
+    justify-content: space-around;
+    height: 150px;
+    align-items: flex-end;
+}
+
+.table__drink{
+    width: 70px;
+    height: 125px;
+    background: url(img/sptite.png) center bottom/95px no-repeat;
+    transition: 0.5s;
+    transform-origin: 50% bottom;
+}
+
+.die{
+    transform: rotateX(90deg);
+}
